@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia Voyages — Tropical &amp; Coastal Escape Booking</title>
+  <meta
+    name="description"
+    content="Book sunlit coastal escapes, island-hopping packages, and small-group adventures with instant date selection and transparent pricing."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       Promo Strip & Crisp Sticky Navigation
+       ===================================================================== -->
+  <div class="promo-bar">
+    <strong>Early Bird Escapes:</strong> Save up to 20% on 2027 Coastal &amp; Island Departures &bull;
+    Free date changes up to 30 days before departure
+    <a href="#deals">See Hot Deals &rarr;</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Aurelia Voyages Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        </span>
+        <span>Aurelia Voyages</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#deals">Hot Deals</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#compare">Compare Tiers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#support">FAQ</a></li>
+        </ul>
+        <div class="header-actions">
+          <a href="tel:+14158904420" class="header-phone">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            (415) 890-4420
+          </a>
+          <a href="#book" class="btn btn-coral">Book Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================================================================
+         Compact Booking-First Hero & Multi-Field Search Bar
+         =================================================================== -->
+    <section class="hero-booking" aria-label="Trip Search and Featured Offer">
+      <div class="container">
+        <div class="hero-banner">
+          <div>
+            <span class="hero-kicker">
+              <span class="dot" aria-hidden="true"></span>
+              2027 Coastal &amp; Island Season Open
+            </span>
+            <h1 class="hero-title">
+              Sun-drenched escapes, <span>booked in minutes.</span>
+            </h1>
+            <p class="hero-subtitle">
+              Compare curated multi-day getaways with handpicked beachfront stays, local captains,
+              and transparent upfront pricing &mdash; zero hidden agency fees.
+            </p>
+            <div class="hero-perks">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="m20 6-11 11-5-5" />
+                </svg>
+                Instant Quote
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="m20 6-11 11-5-5" />
+                </svg>
+                20% Deposit Hold
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="m20 6-11 11-5-5" />
+                </svg>
+                4.9&#9733; Rated Hosts
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-card">
+              <img
+                src="file:///C:/Users/tally/.gemini/antigravity/brain/63034da3-e35a-468f-aeaf-a8c6ea28e35d/hero_amalfi_1796104042114.jpg"
+                alt="Sunlit coastal cliffs and turquoise bay along the Amalfi Coast"
+              />
+            </div>
+            <div class="hero-deal-float">
+              <span class="deal-pill">Save $550</span>
+              <div>
+                <strong>Santorini &amp; Milos Sailing</strong>
+                <span>7 Days &bull; From $2,740 / guest</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overlapping Multi-Field Booking Search Widget -->
+        <div class="booking-widget" role="search" aria-label="Search Tour Packages">
+          <input type="radio" name="search-mode" id="mode-packages" class="mode-radio" checked />
+          <input type="radio" name="search-mode" id="mode-islands" class="mode-radio" />
+          <input type="radio" name="search-mode" id="mode-custom" class="mode-radio" />
+
+          <div class="booking-tabs">
+            <label for="mode-packages" class="booking-tab">All-Inclusive Packages</label>
+            <label for="mode-islands" class="booking-tab">Island Hopping &amp; Sailing</label>
+            <label for="mode-custom" class="booking-tab">Private Tailor-Made</label>
+          </div>
+
+          <form class="search-grid" action="#book" method="get">
+            <div class="search-field">
+              <label for="search-dest">Where to?</label>
+              <select id="search-dest" name="destination">
+                <option value="amalfi">Amalfi Coast &amp; Capri, Italy</option>
+                <option value="santorini">Santorini &amp; Milos, Greece</option>
+                <option value="kyoto">Kyoto &amp; Naoshima, Japan</option>
+                <option value="morocco">Marrakech &amp; High Atlas, Morocco</option>
+                <option value="patagonia">Patagonia, Chile &amp; Argentina</option>
+              </select>
+            </div>
+            <div class="search-field">
+              <label for="search-date">Departure Month</label>
+              <input type="month" id="search-date" name="departure" value="2027-06" />
+            </div>
+            <div class="search-field">
+              <label for="search-days">Duration</label>
+              <select id="search-days" name="duration">
+                <option value="7">5 &ndash; 7 Days</option>
+                <option value="9">8 &ndash; 10 Days</option>
+                <option value="12">11+ Days</option>
+              </select>
+            </div>
+            <div class="search-field">
+              <label for="search-guests">Travelers</label>
+              <select id="search-guests" name="guests">
+                <option value="2">2 Adults</option>
+                <option value="1">1 Adult</option>
+                <option value="4">4 Travelers</option>
+                <option value="6">Group (6+)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-coral">Search Trips</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Featured Seasonal Deals Grid
+         =================================================================== -->
+    <section id="deals" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Featured Deals</span>
+            <h2 class="section-heading">Top sunlit escapes ready to book</h2>
+            <p class="section-subtitle">
+              Handpicked departures with locked-in early bird savings, breakfast daily, and local boat or rail transfers.
+            </p>
+          </div>
+          <a href="#packages" class="btn btn-outline">Browse All Packages</a>
+        </div>
+
+        <div class="deals-grid">
+          <!-- Deal 1 -->
+          <article class="deal-card">
+            <div class="deal-media">
+              <img
+                src="file:///C:/Users/tally/.gemini/antigravity/brain/63034da3-e35a-468f-aeaf-a8c6ea28e35d/dest_santorini_1796104033381.jpg"
+                alt="Whitewashed cliffside terraces overlooking the deep blue Aegean Sea in Santorini"
+              />
+              <span class="deal-badge-top">Save 17%</span>
+              <span class="deal-duration">7 Days / 6 Nights</span>
+            </div>
+            <div class="deal-body">
+              <div>
+                <div class="deal-meta-row">
+                  <span class="deal-location">Greece &bull; Cyclades</span>
+                  <span class="deal-rating"><span>&#9733;</span> 4.9 (142)</span>
+                </div>
+                <h3>Santorini &amp; Milos Island Hop</h3>
+                <p>Cliffside caldera suites paired with a full-day turquoise cove catamaran cruise.</p>
+                <div class="chip-row">
+                  <span class="chip">Sea-View Suite</span>
+                  <span class="chip">Catamaran Day</span>
+                  <span class="chip">Breakfast</span>
+                </div>
+              </div>
+              <div class="deal-footer">
+                <div class="price-block">
+                  <span class="old-price">$3,290</span>
+                  <strong class="new-price">$2,740</strong>
+                  <span class="per-person">per person</span>
+                </div>
+                <a href="#book" class="btn btn-teal">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deal 2 -->
+          <article class="deal-card">
+            <div class="deal-media">
+              <img
+                src="file:///C:/Users/tally/.gemini/antigravity/brain/63034da3-e35a-468f-aeaf-a8c6ea28e35d/hero_amalfi_1796104042114.jpg"
+                alt="Positano coastal cliffs and turquoise water on the Amalfi Coast"
+              />
+              <span class="deal-badge-top deal-badge-top--teal">Best Seller</span>
+              <span class="deal-duration">8 Days / 7 Nights</span>
+            </div>
+            <div class="deal-body">
+              <div>
+                <div class="deal-meta-row">
+                  <span class="deal-location">Italy &bull; Amalfi</span>
+                  <span class="deal-rating"><span>&#9733;</span> 4.9 (218)</span>
+                </div>
+                <h3>Amalfi Coast &amp; Capri by Sea</h3>
+                <p>Private wooden boat day around Capri, lemon-grove dining, and Ravello vistas.</p>
+                <div class="chip-row">
+                  <span class="chip">Private Skipper</span>
+                  <span class="chip">4-Star Boutique</span>
+                  <span class="chip">Transfers</span>
+                </div>
+              </div>
+              <div class="deal-footer">
+                <div class="price-block">
+                  <span class="old-price">$3,850</span>
+                  <strong class="new-price">$3,450</strong>
+                  <span class="per-person">per person</span>
+                </div>
+                <a href="#book" class="btn btn-teal">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deal 3 -->
+          <article class="deal-card">
+            <div class="deal-media">
+              <img
+                src="file:///C:/Users/tally/.gemini/antigravity/brain/63034da3-e35a-468f-aeaf-a8c6ea28e35d/dest_morocco_1796104040954.jpg"
+                alt="Turquoise plunge pool and sunlit arches inside a Marrakech courtyard riad"
+              />
+              <span class="deal-badge-top">Save 15%</span>
+              <span class="deal-duration">8 Days / 7 Nights</span>
+            </div>
+            <div class="deal-body">
+              <div>
+                <div class="deal-meta-row">
+                  <span class="deal-location">Morocco &bull; Marrakech</span>
+                  <span class="deal-rating"><span>&#9733;</span> 4.8 (96)</span>
+                </div>
+                <h3>Marrakech Riads &amp; Atlas Sun</h3>
+                <p>Courtyard pools, souk artisan walks, and starlit desert camp hospitality.</p>
+                <div class="chip-row">
+                  <span class="chip">Heritage Riad</span>
+                  <span class="chip">Desert Dinner</span>
+                  <span class="chip">Local Guide</span>
+                </div>
+              </div>
+              <div class="deal-footer">
+                <div class="price-block">
+                  <span class="old-price">$3,390</span>
+                  <strong class="new-price">$2,890</strong>
+                  <span class="per-person">per person</span>
+                </div>
+                <a href="#book" class="btn btn-teal">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deal 4 -->
+          <article class="deal-card">
+            <div class="deal-media">
+              <img
+                src="file:///C:/Users/tally/.gemini/antigravity/brain/63034da3-e35a-468f-aeaf-a8c6ea28e35d/dest_kyoto_1796104029461.jpg"
+                alt="Kyoto wooden pagoda surrounded by crimson autumn leaves along a stone lantern path"
+              />
+              <span class="deal-badge-top deal-badge-top--teal">Limited Dates</span>
+              <span class="deal-duration">10 Days / 9 Nights</span>
+            </div>
+            <div class="deal-body">
+              <div>
+                <div class="deal-meta-row">
+                  <span class="deal-location">Japan &bull; Kansai</span>
+                  <span class="deal-rating"><span>&#9733;</span> 5.0 (164)</span>
+                </div>
+                <h3>Kyoto &amp; Seto Inland Islands</h3>
+                <p>Tea ceremonies, cedar-bath ryokans, and Naoshima art island ferries.</p>
+                <div class="chip-row">
+                  <span class="chip">Bullet Train</span>
+                  <span class="chip">Ryokan Stay</span>
+                  <span class="chip">Kaiseki Meal</span>
+                </div>
+              </div>
+              <div class="deal-footer">
+                <div class="price-block">
+                  <strong class="new-price">$4,600</strong>
+                  <span class="per-person">per person</span>
+                </div>
+                <a href="#book" class="btn btn-teal">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deal 5 -->
+          <article class="deal-card">
+            <div class="deal-media">
+              <img
+                src="file:///C:/Users/tally/.gemini/antigravity/brain/63034da3-e35a-468f-aeaf-a8c6ea28e35d/dest_patagonia_1796104047672.jpg"
+                alt="Turquoise glacial lake beneath golden granite peaks in Patagonia"
+              />
+              <span class="deal-badge-top deal-badge-top--teal">Small Group</span>
+              <span class="deal-duration">11 Days / 10 Nights</span>
+            </div>
+            <div class="deal-body">
+              <div>
+                <div class="deal-meta-row">
+                  <span class="deal-location">Chile &amp; Argentina</span>
+                  <span class="deal-rating"><span>&#9733;</span> 4.9 (87)</span>
+                </div>
+                <h3>Patagonia Glacial Lakes Trek</h3>
+                <p>Guided Fitz Roy ridge hikes, boat crossings, and warm lakeside estancias.</p>
+                <div class="chip-row">
+                  <span class="chip">Mountain Guide</span>
+                  <span class="chip">Eco-Estancia</span>
+                  <span class="chip">Park Passes</span>
+                </div>
+              </div>
+              <div class="deal-footer">
+                <div class="price-block">
+                  <strong class="new-price">$5,150</strong>
+                  <span class="per-person">per person</span>
+                </div>
+                <a href="#book" class="btn btn-teal">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deal 6 -->
+          <article class="deal-card">
+            <div class="deal-media">
+              <img
+                src="file:///C:/Users/tally/.gemini/antigravity/brain/63034da3-e35a-468f-aeaf-a8c6ea28e35d/mediterranean_twilight_terrace_1796104112706.jpg"
+                alt="Sunlit stone terrace dining overlooking a calm Mediterranean harbor"
+              />
+              <span class="deal-badge-top">Save 12%</span>
+              <span class="deal-duration">6 Days / 5 Nights</span>
+            </div>
+            <div class="deal-body">
+              <div>
+                <div class="deal-meta-row">
+                  <span class="deal-location">Mediterranean &bull; Riviera</span>
+                  <span class="deal-rating"><span>&#9733;</span> 4.9 (110)</span>
+                </div>
+                <h3>Coastal Harbor &amp; Vineyard Week</h3>
+                <p>Sun-warmed coastal villages, olive oil estates, and cliffside sunset dining.</p>
+                <div class="chip-row">
+                  <span class="chip">Wine Pairing</span>
+                  <span class="chip">Harbor Hotel</span>
+                  <span class="chip">Chauffeur</span>
+                </div>
+              </div>
+              <div class="deal-footer">
+                <div class="price-block">
+                  <span class="old-price">$2,950</span>
+                  <strong class="new-price">$2,590</strong>
+                  <span class="per-person">per person</span>
+                </div>
+                <a href="#book" class="btn btn-teal">View Deal</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Pure-CSS Filterable Departures
+         =================================================================== -->
+    <section id="packages" class="section section-ice">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Live Schedule</span>
+            <h2 class="section-heading">Filter upcoming 2027 departures</h2>
+            <p class="section-subtitle">
+              Select a category below to filter available itineraries and remaining seats.
+            </p>
+          </div>
+        </div>
+
+        <input type="radio" name="pkg-cat" id="pkg-all" class="filter-radio" checked />
+        <input type="radio" name="pkg-cat" id="pkg-beach" class="filter-radio" />
+        <input type="radio" name="pkg-cat" id="pkg-culture" class="filter-radio" />
+        <input type="radio" name="pkg-cat" id="pkg-trek" class="filter-radio" />
+
+        <div class="filter-bar" role="group" aria-label="Filter packages by travel category">
+          <label for="pkg-all" class="filter-pill">All Escapes (6)</label>
+          <label for="pkg-beach" class="filter-pill">Beach &amp; Island</label>
+          <label for="pkg-culture" class="filter-pill">Culture &amp; Food</label>
+          <label for="pkg-trek" class="filter-pill">Mountain &amp; Trek</label>
+        </div>
+
+        <div class="packages-grid">
+          <article class="pkg-card" data-type="beach">
+            <div>
+              <div class="pkg-top">
+                <span class="pkg-type">Beach &amp; Island</span>
+                <span class="pkg-seats">4 spots left &bull; Jun 14</span>
+              </div>
+              <h3>Aegean Blue Catamaran Week</h3>
+              <p>Sail between Santorini, Folegandros, and Milos with cove swim stops daily.</p>
+              <ul class="pkg-list">
+                <li>Skipper &amp; chef onboard</li>
+                <li>Volcanic cellar sunset tasting</li>
+                <li>Port transfers included</li>
+              </ul>
+            </div>
+            <div class="pkg-footer">
+              <div class="price-block">
+                <strong class="new-price">$2,740</strong>
+                <span class="per-person">7 days land &amp; sea</span>
+              </div>
+              <a href="#book" class="btn btn-coral">Hold Seat</a>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-type="beach">
+            <div>
+              <div class="pkg-top">
+                <span class="pkg-type">Beach &amp; Island</span>
+                <span class="pkg-seats">6 spots left &bull; Jul 03</span>
+              </div>
+              <h3>Amalfi Cliffside &amp; Capri</h3>
+              <p>Positano beaches, Amalfi boat charters, and sunlit Ravello villa gardens.</p>
+              <ul class="pkg-list">
+                <li>Private wooden gozzo cruise</li>
+                <li>Coastal lemon-grove lunch</li>
+                <li>Boutique 4-star stays</li>
+              </ul>
+            </div>
+            <div class="pkg-footer">
+              <div class="price-block">
+                <strong class="new-price">$3,450</strong>
+                <span class="per-person">8 days all-land</span>
+              </div>
+              <a href="#book" class="btn btn-coral">Hold Seat</a>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-type="culture">
+            <div>
+              <div class="pkg-top">
+                <span class="pkg-type">Culture &amp; Food</span>
+                <span class="pkg-seats">3 spots left &bull; Oct 18</span>
+              </div>
+              <h3>Kyoto Temples &amp; Tea Coast</h3>
+              <p>Kyoto heritage streets, Uji tea masters, and Inland Sea art ferry crossings.</p>
+              <ul class="pkg-list">
+                <li>Green-car Shinkansen rail</li>
+                <li>Two nights luxury ryokan</li>
+                <li>Private dawn temple entry</li>
+              </ul>
+            </div>
+            <div class="pkg-footer">
+              <div class="price-block">
+                <strong class="new-price">$4,600</strong>
+                <span class="per-person">10 days all-land</span>
+              </div>
+              <a href="#book" class="btn btn-coral">Hold Seat</a>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-type="culture">
+            <div>
+              <div class="pkg-top">
+                <span class="pkg-type">Culture &amp; Food</span>
+                <span class="pkg-seats">Open &bull; Sep 22</span>
+              </div>
+              <h3>Marrakech Riads &amp; Spice Trail</h3>
+              <p>Restored courtyard riads, spice market tastings, and Atlas valley picnics.</p>
+              <ul class="pkg-list">
+                <li>Architect-led medina walk</li>
+                <li>Rooftop tagine cooking class</li>
+                <li>Private 4x4 valley transfer</li>
+              </ul>
+            </div>
+            <div class="pkg-footer">
+              <div class="price-block">
+                <strong class="new-price">$2,890</strong>
+                <span class="per-person">8 days all-land</span>
+              </div>
+              <a href="#book" class="btn btn-coral">Hold Seat</a>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-type="trek">
+            <div>
+              <div class="pkg-top">
+                <span class="pkg-type">Mountain &amp; Trek</span>
+                <span class="pkg-seats">5 spots left &bull; Nov 12</span>
+              </div>
+              <h3>Patagonia Granite &amp; Glaciers</h3>
+              <p>El Chaltén day hikes, Grey Glacier boat tour, and Torres del Paine trails.</p>
+              <ul class="pkg-list">
+                <li>Certified alpine naturalists</li>
+                <li>National park permits included</li>
+                <li>Lakeside eco-lodge nights</li>
+              </ul>
+            </div>
+            <div class="pkg-footer">
+              <div class="price-block">
+                <strong class="new-price">$5,150</strong>
+                <span class="per-person">11 days all-land</span>
+              </div>
+              <a href="#book" class="btn btn-coral">Hold Seat</a>
+            </div>
+          </article>
+
+          <article class="pkg-card" data-type="trek">
+            <div>
+              <div class="pkg-top">
+                <span class="pkg-type">Mountain &amp; Trek</span>
+                <span class="pkg-seats">Open &bull; Aug 09</span>
+              </div>
+              <h3>Dolomites Sunlit Ridge Huts</h3>
+              <p>Scenic alpine meadow walks with luggage transferred ahead to mountain lodges.</p>
+              <ul class="pkg-list">
+                <li>Daily bag transfer service</li>
+                <li>Gondola &amp; lift passes</li>
+                <li>Regional Ladin dinners</li>
+              </ul>
+            </div>
+            <div class="pkg-footer">
+              <div class="price-block">
+                <strong class="new-price">$3,780</strong>
+                <span class="per-person">9 days all-land</span>
+              </div>
+              <a href="#book" class="btn btn-coral">Hold Seat</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Package Tier Comparison Cards
+         =================================================================== -->
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Compare Plans</span>
+            <h2 class="section-heading">Pick the booking tier that fits your trip</h2>
+            <p class="section-subtitle">
+              Every tier includes 24/7 WhatsApp &amp; phone concierge, curated maps, and vetted local partners.
+            </p>
+          </div>
+        </div>
+
+        <div class="compare-grid">
+          <article class="tier-card">
+            <div>
+              <h3 class="tier-name">Essential Explorer</h3>
+              <p class="tier-desc">Great for independent travelers who want handpicked stays &amp; routes.</p>
+              <div class="tier-price">
+                <strong>From $2,490</strong>
+                <span>/ 7-day average</span>
+              </div>
+              <ul class="tier-features">
+                <li>4-star boutique coastal hotels</li>
+                <li>Daily breakfast &amp; airport pickup</li>
+                <li>2 guided half-day local tours</li>
+                <li>Carbon-balanced booking</li>
+                <li class="muted">Private boat charter (optional add-on)</li>
+              </ul>
+            </div>
+            <a href="#book" class="btn btn-outline">Choose Essential</a>
+          </article>
+
+          <article class="tier-card tier-card--popular">
+            <span class="popular-ribbon">Most Popular</span>
+            <div>
+              <h3 class="tier-name">Signature Coastal</h3>
+              <p class="tier-desc">Our balanced small-group or couple favorite with sea excursions included.</p>
+              <div class="tier-price">
+                <strong>From $3,290</strong>
+                <span>/ 7-day average</span>
+              </div>
+              <ul class="tier-features">
+                <li>Sea-view suites &amp; heritage riads</li>
+                <li>Private boat or island ferry charter</li>
+                <li>3 signature chef &amp; wine experiences</li>
+                <li>All regional transfers &amp; baggage</li>
+                <li>Free date shift up to 30 days out</li>
+              </ul>
+            </div>
+            <a href="#book" class="btn btn-coral">Choose Signature</a>
+          </article>
+
+          <article class="tier-card">
+            <div>
+              <h3 class="tier-name">Private Horizon</h3>
+              <p class="tier-desc">100% private dates, dedicated chauffeur, and bespoke villa stays.</p>
+              <div class="tier-price">
+                <strong>From $4,850</strong>
+                <span>/ 7-day average</span>
+              </div>
+              <ul class="tier-features">
+                <li>5-star cliffside resorts &amp; private villas</li>
+                <li>Dedicated driver &amp; private skipper</li>
+                <li>After-hours museum &amp; temple access</li>
+                <li>Custom daily pacing &amp; dining concierge</li>
+                <li>Flexible 14-day cancellation window</li>
+              </ul>
+            </div>
+            <a href="#book" class="btn btn-teal">Request Private</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Why Book With Us (Sunlit Sand Strip)
+         =================================================================== -->
+    <section class="section section-sand" aria-label="Booking Guarantees">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Why Aurelia</span>
+            <h2 class="section-heading">Built for stress-free sunny getaways</h2>
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Price Lock Guarantee</h3>
+            <p>Once your 20% deposit is placed, hotel and transfer rates never increase.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect width="18" height="18" x="3" y="4" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+            </div>
+            <h3>Flexible Rescheduling</h3>
+            <p>Move your departure month free of charge up to 30 days before check-in.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18M12 3a14 14 0 0 1 0 18" />
+              </svg>
+            </div>
+            <h3>Local Coastal Hosts</h3>
+            <p>Regional teams in Italy, Greece, Japan, Morocco, and Patagonia on standby.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" />
+              </svg>
+            </div>
+            <h3>Vetted Sunny Stays</h3>
+            <p>Every property is inspected annually for walkability, pools, and sea views.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Verified Traveler Reviews
+         =================================================================== -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Traveler Reviews</span>
+            <h2 class="section-heading">Rated 4.9 / 5 across 640+ departures</h2>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="verified-tag">Verified Booking</span>
+              </div>
+              <p>
+                &ldquo;Booking the Signature Coastal tier for Santorini &amp; Milos saved us hours of ferry
+                research. The private catamaran cove day was the highlight of our summer.&rdquo;
+              </p>
+            </div>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">KM</div>
+              <div>
+                <strong>Kieran &amp; Maya Patel</strong>
+                <span>Santorini &amp; Milos &bull; June</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="verified-tag">Verified Booking</span>
+              </div>
+              <p>
+                &ldquo;Transparent pricing made comparing options easy. Every driver arrived early,
+                and our Ravello terrace hotel had the best lemon-grove view on the coast.&rdquo;
+              </p>
+            </div>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">DR</div>
+              <div>
+                <strong>Daniela Rossi</strong>
+                <span>Amalfi Coast &bull; July</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="verified-tag">Verified Booking</span>
+              </div>
+              <p>
+                &ldquo;We switched our Kyoto dates two months out with zero penalty. Having bullet
+                train seats and ryokan check-ins pre-arranged made the trip completely effortless.&rdquo;
+              </p>
+            </div>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">EL</div>
+              <div>
+                <strong>Elena &amp; Marcus Lin</strong>
+                <span>Kyoto &amp; Islands &bull; October</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FAQ & Instant Quote Booking Form
+         =================================================================== -->
+    <section id="support" class="section section-ice">
+      <div class="container support-grid">
+        <div>
+          <span class="eyebrow">Booking Help</span>
+          <h2 class="section-heading">Common questions before you book</h2>
+          <p class="section-subtitle">
+            Quick answers on deposits, flights, and custom dates.
+          </p>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How much is the deposit to lock in a deal price?</summary>
+              <p>
+                A refundable 20% deposit locks in your hotel rooms, boat charters, and early-bird rate.
+                The remaining balance is due 45 days before departure.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Are international flights included in package prices?</summary>
+              <p>
+                Land &amp; island packages include all internal ferries, trains, and private transfers.
+                Our air desk can add flights from your home airport on the same itinerary if desired.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I combine two regions into one custom itinerary?</summary>
+              <p>
+                Yes &mdash; popular pairings include Amalfi + Santorini or Marrakech + Mediterranean Coast.
+                Mention both regions in the booking form for a combined quote.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>What happens if weather affects a sailing excursion?</summary>
+              <p>
+                Our local hosts automatically reschedule boat days or swap to an equivalent private
+                coastal tour and wine tasting at no extra cost.
+              </p>
+            </details>
+          </div>
+        </div>
+
+        <div id="book" class="booking-panel">
+          <h2>Request your instant trip quote</h2>
+          <p>
+            Choose your preferred package or tier &mdash; our coastal specialists reply within 24 hours
+            with confirmed availability and pricing.
+          </p>
+
+          <form class="booking-form" action="#book" method="post">
+            <div class="form-group">
+              <label for="book-name">Full Name</label>
+              <input type="text" id="book-name" name="name" placeholder="Jordan Taylor" required />
+            </div>
+            <div class="form-group">
+              <label for="book-email">Email Address</label>
+              <input type="email" id="book-email" name="email" placeholder="jordan@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="book-package">Package / Destination</label>
+              <select id="book-package" name="package">
+                <option value="santorini">Santorini &amp; Milos Island Hop ($2,740)</option>
+                <option value="amalfi">Amalfi Coast &amp; Capri ($3,450)</option>
+                <option value="morocco">Marrakech Riads &amp; Atlas ($2,890)</option>
+                <option value="kyoto">Kyoto &amp; Seto Islands ($4,600)</option>
+                <option value="patagonia">Patagonia Glacial Lakes ($5,150)</option>
+                <option value="custom">Custom Multi-Stop Trip</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="book-tier">Preferred Tier</label>
+              <select id="book-tier" name="tier">
+                <option value="signature">Signature Coastal (Popular)</option>
+                <option value="essential">Essential Explorer</option>
+                <option value="private">Private Horizon</option>
+              </select>
+            </div>
+            <div class="form-group form-group--full">
+              <label for="book-notes">Dates, Group Size &amp; Preferences</label>
+              <textarea
+                id="book-notes"
+                name="notes"
+                placeholder="e.g., 2 adults, June 2027, sea-view balcony, vegetarian dining..."
+              ></textarea>
+            </div>
+            <div class="form-group form-group--full">
+              <button type="submit" class="btn btn-coral">Get My Free Quote</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Footer
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2" />
+              </svg>
+            </span>
+            <span>Aurelia Voyages</span>
+          </a>
+          <p>
+            Modern coastal and cultural travel agency offering transparent packages, local skippers,
+            and flexible bookings worldwide.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Top Escapes</h4>
+          <ul>
+            <li><a href="#deals">Santorini &amp; Milos</a></li>
+            <li><a href="#deals">Amalfi Coast &amp; Capri</a></li>
+            <li><a href="#deals">Marrakech &amp; Atlas</a></li>
+            <li><a href="#deals">Kyoto &amp; Islands</a></li>
+            <li><a href="#deals">Patagonia Treks</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Booking</h4>
+          <ul>
+            <li><a href="#packages">2027 Schedule</a></li>
+            <li><a href="#compare">Compare Tiers</a></li>
+            <li><a href="#reviews">Verified Reviews</a></li>
+            <li><a href="#support">Deposit &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Concierge Desk</h4>
+          <ul>
+            <li><a href="tel:+14158904420">+1 (415) 890-4420</a></li>
+            <li><a href="mailto:bookings@aureliavoyages.example">bookings@aureliavoyages.example</a></li>
+            <li>Mon&ndash;Sat &bull; 8am&ndash;7pm PT</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aurelia Voyages. Pure HTML5 &amp; CSS3 Tropical Booking Edition.</p>
+        <p>ATOL &amp; Carbon-Balanced Travel Partner</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
